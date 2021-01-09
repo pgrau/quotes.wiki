@@ -7,4 +7,6 @@ Welcome to Api Team wiki
     1.2 [Domain Events](https://github.com/pgrau/quotes/wiki/Domain-Events)
     
     1.3 [Event Store](https://github.com/pgrau/quotes/wiki/Event-Store)
+
+    1.4 [Event Bus](https://github.com/pgrau/quotes/wiki/Event-Bus)
    
