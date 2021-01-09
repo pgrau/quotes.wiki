@@ -59,4 +59,6 @@ We use [RabbitMQ](https://www.rabbitmq.com/) as message broker
 
         durable
 
-        
+3. **Consumers**
+
+   See the specific page dedicated to [consumers](https://github.com/pgrau/quotes/wiki/Consumer)
