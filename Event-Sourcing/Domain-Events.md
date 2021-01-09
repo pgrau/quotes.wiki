@@ -25,8 +25,8 @@ Properties of domain events:
 4. **NAME** Is the type of the domain event.
 5. **PAYLOAD** contain all attributes of the domain event and it will be stored as json.
 6. **PRIORITY** of the domain event. Subscribers will receive the domain events by priority.
-7. **IS PUBLISHABLE** indicates if the domain event mus be publisd on the message broker.
-8. **OCCURRED ON** indicates the time has been created the domain event.
+7. **IS PUBLISHABLE** indicates if the domain event mus be published on the [message broker](https://github.com/pgrau/quotes/wiki/Message-Broker).
+8. **OCCURRED ON** indicates the time has been created the domain event. All dates stored include milliseconds.
 
 [Example of domain event](https://github.com/pgrau/quotes/blob/main/src/Api/Domain/Model/Author/AuthorCreatedV1.php):
 
