@@ -14,5 +14,9 @@ Welcome to Api Team wiki
 
     1.6 [Consumer](https://github.com/pgrau/quotes/wiki/Consumer)
 
-    1.7 [Installation](https://github.com/pgrau/quotes/wiki/Installation)  
+    1.7 [Event Dispatcher](https://github.com/pgrau/quotes/wiki/Consumer)
+
+    1.8 [Subscriber](https://github.com/pgrau/quotes/wiki/Subscriber)
+
+    1.9 [Installation](https://github.com/pgrau/quotes/wiki/Installation)
    
