@@ -23,7 +23,3 @@ CREATE TABLE IF NOT EXISTS `event_store` (
 ```
 
 We use a [Doctrine DBAL Store](https://github.com/pgrau/quotes/blob/main/src/Shared/Infrastructure/Persistence/Dbal/Event/DbalEventStore.php).
-
-
-
-
