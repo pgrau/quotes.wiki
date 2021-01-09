@@ -13,4 +13,6 @@ Welcome to Api Team wiki
     1.5 [Message Broker](https://github.com/pgrau/quotes/wiki/Message-Broker)
 
     1.6 [Consumer](https://github.com/pgrau/quotes/wiki/Consumer)
+
+    1.7 [Installation](https://github.com/pgrau/quotes/wiki/Installation)  
    
