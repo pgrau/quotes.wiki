@@ -2,8 +2,10 @@ Welcome to Api Team wiki
 
 **API**
 
-[Contracts](https://github.com/pgrau/quotes/wiki/Contract)  
-[OpenAPI Specification](https://github.com/pgrau/quotes/wiki/OpenAPI)     
+[Contracts](https://github.com/pgrau/quotes/wiki/Contract) 
+
+[OpenAPI Specification](https://github.com/pgrau/quotes/wiki/OpenAPI)
+
 [Postman Collection](https://github.com/pgrau/quotes/wiki/Postman)
 
 **Ports ans Adapters / Hexagonal Architecture**
