@@ -8,7 +8,7 @@
     1 QA
     1 DevOps
 
-**Estimation Time:
+**Estimation Time:**
 
     Developers  59 hours
     QA          9 hours
