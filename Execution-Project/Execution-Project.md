@@ -6,9 +6,15 @@
 
     2 Developers
     1 QA
-    1 DevOps
+    2 DevOps
 
-**Estimation Time:** 64 hours
+**Estimation Time:
+
+    Developers  59 hours
+    QA          9 hours
+    DevOps      60,5 hours 
+
+    Total       128.5 hours
 
 **Strategy:**
 
@@ -23,7 +29,7 @@ We will have two days for solve all bugs / incidences found.
 
 **Plan Execution:**
 
-![Plan Execution](https://user-images.githubusercontent.com/4202896/104132061-41812e80-537b-11eb-8597-1fd50ea63671.png)
+![Plan Execution](https://user-images.githubusercontent.com/4202896/104132715-61b2ec80-537f-11eb-9695-96dab26f3f79.png)
 
 **Tasks:**
 
