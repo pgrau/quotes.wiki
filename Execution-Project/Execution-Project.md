@@ -1,6 +1,6 @@
 # 🎯 Strategy and Plan Execution
 
-**Business Requirement** Quote API need be finished the 10th of January
+**Business Requirement** Quote API needs be working on production the 10th of January
 
 **Roles**: Developer, QA and DevOps
 
