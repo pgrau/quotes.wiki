@@ -1,5 +1,9 @@
 Welcome to Api Team wiki
 
+**Strategy and Plan Execution**
+
+[Strategy and Plan Execution](https://github.com/pgrau/quotes/wiki/Execution-Project)
+
 **API**
 
 [Contracts](https://github.com/pgrau/quotes/wiki/Contract) 
