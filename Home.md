@@ -39,3 +39,11 @@ Welcome to Api Team wiki
 **Query Bus**
 
 [Query Bus](https://github.com/pgrau/quotes/wiki/Query-Bus)
+
+**Test**
+
+You can execute all tests with the follow command `make test`
+
+[phpspec](https://github.com/pgrau/quotes/wiki/phpspec)
+
+[Behat](https://github.com/pgrau/quotes/wiki/Behat)

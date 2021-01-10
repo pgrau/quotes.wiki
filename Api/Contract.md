@@ -1,6 +1,6 @@
 # 🎯 Contract
 
-Every endpoint must have a contract done by JSON SCHEMA with the follow information:
+Every endpoint must have a contract done by [JSON SCHEMA](https://json-schema.org/) with the follow information:
 
 - Endpoint Definition
 - Request Schema (if the request contain BODY)
