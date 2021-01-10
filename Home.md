@@ -19,4 +19,11 @@ Welcome to Api Team wiki
     1.8 [Subscriber](https://github.com/pgrau/quotes/wiki/Subscriber)
 
     1.9 [Installation](https://github.com/pgrau/quotes/wiki/Installation)
-   
+
+2. **Command Bus**
+
+   2.1 [Command Bus](https://github.com/pgrau/quotes/wiki/Command-Bus)
+
+3. **Query Bus**
+
+   3.1 [Command Bus](https://github.com/pgrau/quotes/wiki/Query-Bus)   
