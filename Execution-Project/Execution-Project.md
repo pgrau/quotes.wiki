@@ -1,6 +1,6 @@
 # 🎯 Strategy and Plan Execution
 
-**Roles** Envolved: Developer, QA and DevOps
+**Roles**: Developer, QA and DevOps
 
 **Members**
 
@@ -8,7 +8,7 @@
     1 QA
     1 DevOps
 
-**Estimation Time:** 1 week
+**Estimation Time:** 64 hours
 
 **Tasks:**
 
