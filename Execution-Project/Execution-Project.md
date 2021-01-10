@@ -12,8 +12,6 @@
 
 **Tasks:**
 
-We can follow the status of every task.
-
 - [Open Issues](https://github.com/pgrau/quotes/issues)
 
 - [Closed Issues](https://github.com/pgrau/quotes/issues?q=is%3Aissue+is%3Aclosed)
