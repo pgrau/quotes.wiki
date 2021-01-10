@@ -6,7 +6,7 @@ We organize the code with the follow structure:
 
 ````
 src
-├── Bouned Context
+├── Bounded Context
 │ ├── Application
 │ │ ├── Command
 │ │ └── Query
