@@ -18,14 +18,11 @@
 
 **Strategy:**
 
-We have a time very limited for delivery Quotes API and for this reason the team will work during the weekend too. 
-If the team can work during the weekend we will delivery the API on 10th of January if not we will delivery the API on 12th of January.
+Almost all development / test and infrastructure required it will be finish on friday but if we need solve bugs / incidences then we will need work during the weekend.
 
 QA will test only business stories because if business stories are well implemented then  event sourcing task it will indicate is well implemented.
 
 Stakeholders will can test the api the 9th of January with [Postman](https://github.com/pgrau/quotes/wiki/Postman) before deploy to production.
-
-We will have two days for solve all bugs / incidences found.
 
 **Plan Execution:**
 
