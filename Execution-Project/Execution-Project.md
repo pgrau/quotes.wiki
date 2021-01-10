@@ -1,4 +1,4 @@
-# 🎯 Plan Execution
+# 🎯 Strategy and Plan Execution
 
 **Roles** Envolved: Developer, QA and DevOps
 
@@ -8,7 +8,7 @@
 
 QA will test only business stories because if business stories are well implemented then  event sourcing task it will indicate is well implemented.
 
-We will have two days for solve all bugs found and all steakholders will can test the api before deploy to production.
+Stakeholders will can test the api the 9th of January with [Postman]((https://github.com/pgrau/quotes/wiki/Postman)) before deploy to production.
 
 **Plan Execution:**
 
