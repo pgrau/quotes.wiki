@@ -10,12 +10,6 @@
 
 **Estimation Time:** 64 hours
 
-**Tasks:**
-
-- [Open Issues](https://github.com/pgrau/quotes/issues)
-
-- [Closed Issues](https://github.com/pgrau/quotes/issues?q=is%3Aissue+is%3Aclosed)
-
 **Strategy:**
 
 We have a time very limited for delivery Quotes API and for this reason the team will work during the weekend too. 
@@ -29,4 +23,11 @@ We will have two days for solve all bugs / incidences found.
 
 **Plan Execution:**
 
-![Plan Execution](https://user-images.githubusercontent.com/4202896/104125863-b93e6180-5359-11eb-8049-536b58aa4b2f.png)
+![Plan Execution](https://user-images.githubusercontent.com/4202896/104132061-41812e80-537b-11eb-8597-1fd50ea63671.png)
+
+**Tasks:**
+
+- [Open Issues](https://github.com/pgrau/quotes/issues)
+
+- [Closed Issues](https://github.com/pgrau/quotes/issues?q=is%3Aissue+is%3Aclosed)
+
