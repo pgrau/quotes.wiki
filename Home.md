@@ -1,8 +1,14 @@
 Welcome to Api Team wiki
 
+**API**
+
+[Contracts](https://github.com/pgrau/quotes/wiki/Contract)  
+[OpenAPI Specification](https://github.com/pgrau/quotes/wiki/OpenAPI)     
+[Postman Collection](https://github.com/pgrau/quotes/wiki/Postman)
+
 **Ports ans Adapters / Hexagonal Architecture**
 
-   [Ports ans Adapters / Hexagonal Architecture](https://github.com/pgrau/quotes/wiki/Hexagonal-Architecture)
+[Ports ans Adapters / Hexagonal Architecture](https://github.com/pgrau/quotes/wiki/Hexagonal-Architecture)
 
 **Event Sourcing**
     
@@ -26,8 +32,8 @@ Welcome to Api Team wiki
 
 **Command Bus**
 
-   [Command Bus](https://github.com/pgrau/quotes/wiki/Command-Bus)
+[Command Bus](https://github.com/pgrau/quotes/wiki/Command-Bus)
 
 **Query Bus**
 
-   [Query Bus](https://github.com/pgrau/quotes/wiki/Query-Bus)
+[Query Bus](https://github.com/pgrau/quotes/wiki/Query-Bus)
