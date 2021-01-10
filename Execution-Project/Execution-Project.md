@@ -11,3 +11,5 @@ Plan Execution:
 Strategy:
 
 QA will test only business stories because if business stories are well implemented then  event sourcing task it will indicate is well implemented.
+
+We will have two days for solve all bugs found.
