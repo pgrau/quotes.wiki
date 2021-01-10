@@ -26,4 +26,4 @@ Welcome to Api Team wiki
 
 3. **Query Bus**
 
-   3.1 [Command Bus](https://github.com/pgrau/quotes/wiki/Query-Bus)   
+   3.1 [Query Bus](https://github.com/pgrau/quotes/wiki/Query-Bus)   

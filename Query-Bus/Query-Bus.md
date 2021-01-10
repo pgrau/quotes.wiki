@@ -1,6 +1,6 @@
-# 🎯 Command Bus
+# 🎯 Query Bus
 
-We use the command bus for all use cases need be executed without transaction
+We use the query bus for all use cases need be executed without transaction
 
 We use the follow open source packages:
 
@@ -9,7 +9,7 @@ We use the follow open source packages:
 If you want add a new query you need do the follow steps:
 
 - Add your query handler on [QueryBusFactory::map](https://github.com/pgrau/quotes/blob/main/src/Shared/Infrastructure/Bus/League/QueryBusFactory.php)
-- Comfigure your command handler on [QueryBusProvider](https://github.com/pgrau/quotes/blob/main/src/Shared/Infrastructure/Bus/League/QueryBusProvider.php)
+- Configure your command handler on [QueryBusProvider](https://github.com/pgrau/quotes/blob/main/src/Shared/Infrastructure/Bus/League/QueryBusProvider.php)
 
 Example of use:
 

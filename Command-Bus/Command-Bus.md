@@ -10,7 +10,7 @@ We use the follow open source packages:
 If you want add a new command you need do the follow steps:
 
 - Add your command handler on [CommandBusFactory::map](https://github.com/pgrau/quotes/blob/main/src/Shared/Infrastructure/Bus/League/CommandBusFactory.php)
-- Comfigure your command handler on [CommandBusProvider](https://github.com/pgrau/quotes/blob/main/src/Shared/Infrastructure/Bus/League/CommandBusProvider.php)
+- Configure your command handler on [CommandBusProvider](https://github.com/pgrau/quotes/blob/main/src/Shared/Infrastructure/Bus/League/CommandBusProvider.php)
 
 Example of use:
 
